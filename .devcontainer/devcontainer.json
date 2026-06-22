@@ -17,7 +17,7 @@
 			"components": "rust-analyzer,rust-src,rustfmt,clippy"
 		},
 		"ghcr.io/shyim/devcontainers-features/bun:0": {},
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"version": "24",
 			"installYarn": true
 		}
